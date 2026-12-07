@@ -1,6 +1,7 @@
 {
   "enabledPlugins": {
-    "fa-platform-plugin@tibber-claude-plugins": true
+    "fa-platform-plugin@tibber-claude-plugins": true,
+    "platform-engineering-skills@tibber-claude-plugins": true
   },
   "extraKnownMarketplaces": {
     "tibber-claude-plugins": {
@@ -9,5 +10,6 @@
         "repo": "tibber/claude-plugins"
       }
     }
-  }
+  },
+  "autoMemoryEnabled": false
 }
