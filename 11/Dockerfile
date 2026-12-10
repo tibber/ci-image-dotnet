@@ -20,7 +20,7 @@ RUN wget https://dot.net/v1/dotnet-install.sh && \
     gpg --verify dotnet-install.sig dotnet-install.sh && \
     # Make script executable and run installation
     chmod +x dotnet-install.sh && \
-    sudo ./dotnet-install.sh --version 11.0.100 --install-dir /usr/share/dotnet && \
+    sudo ./dotnet-install.sh --version 11.0.101 --install-dir /usr/share/dotnet && \
     sudo ln -s /usr/share/dotnet/dotnet /usr/local/bin/dotnet && \
     dotnet tool install -g trx2junit && \
     # Cleanup
